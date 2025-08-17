@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnonConnect Discussion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">AnonConnect</a>
+  <div class="nav-topic" id="current-topic"></div>
+  <button onclick="location.href='index.html'" class="back-btn">← All Topics</button>
+</nav>
+<main class="topic-main">
+    <div class="post-form-container">
+        <h3>Share Anonymously</h3>
+        <textarea id="post-content" placeholder="Share your thoughts… (anonymous, unlimited duration,)" maxlength=""></textarea>
+        <div class="form-footer">
+            <span id="char-count"></span>
+            <button id="submit-post" class="submit-btn">Post</button>
+        </div>
+    </div>
+    <div class="posts-container" id="posts-container"></div>
+</main>
+<div id="comment-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Add Supportive Comment</h3>
+        <textarea id="comment-input" placeholder="Share your supportive thoughts…" maxlength=""></textarea>
+        <div class="modal-footer">
+            <span id="comment-char-count"></span>
+            <button id="submit-comment" class="submit-btn">Comment</button>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

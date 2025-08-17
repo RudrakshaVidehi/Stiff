@@ -1,0 +1,133 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Inter', sans-serif;
+    background: #181a20;
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+.navbar {
+    background: #22232a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #292b33;
+}
+.nav-logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fafafa;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+.nav-tagline { color: #aaa; font-size: 1rem; }
+.main-container {
+    max-width: 1400px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+.topics-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 2rem;
+}
+.topic-card {
+    background: #25272f;
+    border-radius: 18px;
+    padding: 2rem;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.24);
+    cursor: pointer;
+    display: flex; flex-direction: column; justify-content: space-between;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+.topic-card:hover {
+    box-shadow: 0 2px 24px #4a90e2;
+    transform: translateY(-4px) scale(1.015);
+}
+.topic-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #e5e6eb;
+    margin-bottom: .7rem;
+    border-bottom: 2px solid #4a90e2;
+    padding-bottom: .5rem;
+}
+.topic-description { font-size: 1.02rem; color: #aaa; margin-bottom: 1rem; flex-grow: 1;}
+.topic-count { font-size: .95rem; color: #4a90e2; font-weight: 600; text-align: right; }
+.footer {
+    background: #22232a;
+    color: #aaa;
+    text-align: center;
+    padding: 2rem 0; margin-top: 2rem;
+}
+@media (max-width: 1200px) { .topics-container { grid-template-columns: repeat(3,1fr); } }
+@media (max-width: 800px) { .topics-container { grid-template-columns: 1fr; } }
+
+/* Topic Page Styles */
+.topic-main { max-width: 800px; margin: 2rem auto; padding:0 2rem;}
+.post-form-container {
+    background: #25272f;
+    border-radius: 14px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.20);
+}
+.post-form-container h3 { color: #e0e0e0; margin-bottom: 1rem; }
+#post-content, #comment-input {
+    width: 100%;
+    min-height: 100px;
+    border: 2px solid #31343b;
+    border-radius: 10px;
+    padding: 1rem;
+    background: #21232b;
+    color: #e0e0e0;
+    font-size: 1rem;
+    resize: vertical;
+}
+#post-content:focus, #comment-input:focus { outline: none; border-color: #4a90e2; }
+.form-footer { display: flex; justify-content: space-between; align-items: center;margin-top: .5rem;}
+.submit-btn {
+    background: #4a90e2;
+    color: white;
+    border: none;
+    padding: .6rem 1.3rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+.submit-btn:hover { background: #357abd; }
+.post { background: #25272f; border-radius: 13px; padding: 1.3rem; margin-bottom: 1rem; }
+.post-header { color: #888; font-size: 0.95rem; margin-bottom: .5rem; }
+.post-content { margin-bottom: .5rem; line-height: 1.6; color: #e0e0e0; font-size: 1.07rem;}
+.post-actions { display: flex; gap: 1rem; align-items: center; margin-bottom: .5rem;}
+.relate-btn {
+    background: #4a90e2;
+    color: white;
+    border: none;
+    padding: 0.4rem 1.1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+.relate-btn:hover { background: #357abd;}
+.comment-btn {
+    background: transparent;
+    border: 1px solid #4a90e2;
+    color: #4a90e2;
+    padding: 0.4rem 1.1rem;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+.comment-btn:hover { background: #4a90e2; color: white;}
+.comments-section { margin-top: 1rem; border-top: 1px solid #2d3141; padding-top: .5rem;}
+.comment { background: #21232b; padding: .8rem; border-radius: 7px; margin-bottom: .3rem; font-size: 0.98rem;}
+.modal { display: none; position: fixed; z-index: 1000; left:0;top:0;width:100%;height:100%;background-color:rgba(0,0,0,0.65);}
+.modal-content { background: #25272f; margin: 10% auto; padding: 2rem; border-radius: 13px; width: 90%; max-width: 500px; color: #e0e0e0;}
+.close { color: #888; float: right; font-size: 28px;font-weight: bold;cursor: pointer;}
+.close:hover { color: #e62424;}
+.back-btn { background: #4a90e2; color: white; border: none; padding: .4rem 1rem; border-radius: 20px; cursor:pointer; font-size: .92rem;}
+.back-btn:hover { background: #357abd; }

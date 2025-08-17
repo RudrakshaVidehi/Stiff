@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnonConnect - Anonymous Topic Communities</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="nav-logo" href="index.html">AnonConnect</a>
+    <p class="nav-tagline">Share freely, connect genuinely</p>
+  </nav>
+  <main class="main-container">
+    <h2 style="color:#fafafa;text-align:center;font-size:2.1rem;font-weight:700;margin-bottom:2rem;">Anonymous Topic Communities</h2>
+    <div class="topics-container">
+        <div class="topic-card" onclick="location.href='topic.html?topic=fitness'">
+            <div class="topic-title">Fitness</div>
+            <p class="topic-description">Share your Journey, Give Challenges</p>
+            <div class="topic-count" id="fitness-count">0 active discussions</div>
+        </div>
+        <div class="topic-card" onclick="location.href='topic.html?topic=art'">
+            <div class="topic-title">Art</div>
+            <p class="topic-description">Express creativity, Art skill, Give and take compliments</p>
+            <div class="topic-count" id="art-count">0 active discussions</div>
+        </div>
+        <div class="topic-card" onclick="location.href='topic.html?topic=coding'">
+            <div class="topic-title">Coding</div>
+            <p class="topic-description">Discuss programming, share solutions</p>
+            <div class="topic-count" id="coding-count">0 active discussions</div>
+        </div>
+        <div class="topic-card" onclick="location.href='topic.html?topic=relationships'">
+            <div class="topic-title">Relationships</div>
+            <p class="topic-description">Don't have to explain this [be Human]</p>
+            <div class="topic-count" id="relationships-count">0 active discussions</div>
+        </div>
+        <div class="topic-card" onclick="location.href='topic.html?topic=manipal'">
+            <div class="topic-title">Manipal</div>
+            <p class="topic-description">An anonymous space for Manipal community discussions</p>
+            <div class="topic-count" id="manipal-count">0 active discussions</div>
+        </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <p>© 2025 AnonConnect - Building authentic anonymous communities</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
